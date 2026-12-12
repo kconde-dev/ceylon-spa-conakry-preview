@@ -1,0 +1,161 @@
+{
+  "isLiveClient": false,
+  "categoryId": "boutique",
+  "language": "fr",
+  "themeStyle": "warm-hospitality",
+  "heroVariant": "full-banner",
+  "headerVariant": "clean-bar",
+  "sectionOrder": "services-first",
+  "cardVariant": "soft-tinted",
+  "accentStyle": "gold-luxury",
+  "palette": {
+    "primary": "#6B7C45",
+    "secondary": "#F6F3EA",
+    "accent": "#C8A96A",
+    "surfaceMode": "light"
+  },
+  "brand": {
+    "name": "Ceylon Herbal SPA & Beauty Salon",
+    "shortName": "Ceylon SPA",
+    "tagline": "Votre oasis de bien-être au cœur de Kipé",
+    "description": "Ceylon Herbal SPA & Beauty Salon vous accueille à Kipé pour des soins spa, beauté et bien-être inspirés des traditions naturelles. Détente, éclat et professionnalisme dans un cadre apaisant.",
+    "badgeText": "Spa & Beauté Naturelle",
+    "establishedYear": "2024"
+  },
+  "contact": {
+    "whatsapp": "https://wa.me/224613796183",
+    "phoneDisplay": "+224 613 79 61 83",
+    "email": "",
+    "neighborhood": "Kipé",
+    "city": "Conakry",
+    "address": "Kipé, Conakry",
+    "hours": "Lun – Sam · 09h00 – 20h00",
+    "googleMapsUrl": ""
+  },
+  "images": {
+    "heroUrl": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1400&auto=format&fit=crop",
+    "secondaryUrl": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?q=80&w=1200&auto=format&fit=crop",
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=900&auto=format&fit=crop",
+        "caption": "Ambiance spa relaxante",
+        "tag": "Spa"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=900&auto=format&fit=crop",
+        "caption": "Soins du visage et beauté",
+        "tag": "Beauté"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=900&auto=format&fit=crop",
+        "caption": "Rituels bien-être naturels",
+        "tag": "Bien-être"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600334129128-685c5582fd35?q=80&w=900&auto=format&fit=crop",
+        "caption": "Massage et détente",
+        "tag": "Massage"
+      }
+    ]
+  },
+  "highlights": [
+    "Soins spa & beauté naturels",
+    "Cadre calme et professionnel à Kipé",
+    "Réservation rapide sur WhatsApp",
+    "Équipe attentionnée et qualifiée"
+  ],
+  "services": [
+    {
+      "title": "Massage Relaxant",
+      "description": "Détendez votre corps et votre esprit avec nos massages professionnels.",
+      "tag": "Spa",
+      "priceOrNote": "Sur réservation"
+    },
+    {
+      "title": "Soins du Visage",
+      "description": "Nettoyage, hydratation et éclat pour tous types de peau.",
+      "tag": "Beauté",
+      "priceOrNote": "Sur devis"
+    },
+    {
+      "title": "Manucure & Pédicure",
+      "description": "Mains et pieds soignés avec des produits de qualité.",
+      "tag": "Beauté",
+      "priceOrNote": "Sur réservation"
+    },
+    {
+      "title": "Rituels Herbal",
+      "description": "Soins inspirés des traditions naturelles pour un bien-être complet.",
+      "tag": "Bien-être",
+      "priceOrNote": "Sur devis"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Aïssatou D.",
+      "rating": 5,
+      "quote": "Un accueil chaleureux et des soins impeccables. Je recommande vivement Ceylon SPA à Kipé.",
+      "roleOrContext": "Cliente régulière",
+      "neighborhood": "Kipé"
+    },
+    {
+      "name": "Mariama S.",
+      "rating": 5,
+      "quote": "Le cadre est apaisant et le service est professionnel. Mon meilleur moment détente à Conakry.",
+      "roleOrContext": "Cliente",
+      "neighborhood": "Ratoma"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Comment prendre rendez-vous ?",
+      "answer": "Contactez-nous directement sur WhatsApp au +224 613 79 61 83 pour réserver votre créneau."
+    },
+    {
+      "question": "Où êtes-vous situés ?",
+      "answer": "Nous sommes situés à Kipé, Conakry. Écrivez-nous sur WhatsApp pour l'itinéraire exact."
+    },
+    {
+      "question": "Quels types de soins proposez-vous ?",
+      "answer": "Nous proposons des massages, soins du visage, manucure, pédicure et rituels bien-être à base de produits naturels."
+    }
+  ],
+  "sectorExtra": {
+    "mode": "showcase-booking",
+    "sectionTitle": "Nos forfaits bien-être",
+    "sectionSubtitle": "Choisissez votre soin et réservez en un clic sur WhatsApp",
+    "ctaLabel": "Réserver ce soin",
+    "items": [
+      {
+        "id": "detente-express",
+        "title": "Détente Express",
+        "category": "Massage",
+        "meta": "45 min",
+        "detail": "Un massage relaxant pour relâcher les tensions du quotidien.",
+        "priceOrDelay": "Sur réservation"
+      },
+      {
+        "id": "eclat-visage",
+        "title": "Éclat Visage",
+        "category": "Soin visage",
+        "meta": "60 min",
+        "detail": "Soin complet pour nettoyer, hydrater et illuminer votre peau.",
+        "priceOrDelay": "Sur devis"
+      },
+      {
+        "id": "rituel-ceylon",
+        "title": "Rituel Ceylon",
+        "category": "Pack bien-être",
+        "meta": "90 min",
+        "detail": "Combinaison massage + soin naturel pour une expérience complète.",
+        "priceOrDelay": "Sur réservation"
+      }
+    ]
+  },
+  "navigation": [
+    { "label": "Services", "href": "#services" },
+    { "label": "Offres", "href": "#offres" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "showVitflowPreviewBar": true
+}
